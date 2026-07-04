@@ -1,5 +1,8 @@
 export interface Painting {
   id: string;
+  /** Controls gallery sequence — lower shows first. Left in steps of 10 so a
+   * new piece can be inserted between two others without renumbering everything. */
+  order: number;
   title: string;
   medium: string;
   year?: number;
@@ -13,6 +16,7 @@ export interface Painting {
 export const paintings: Painting[] = [
   {
     id: "scarlet-portrait",
+    order: 10,
     title: "Scarlet Muse",
     medium: "Acrylic and ink on canvas",
     year: 2016,
@@ -24,6 +28,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "woman-with-the-blue-flame",
+    order: 20,
     title: "Keeper of the Flame",
     medium: "Soft pastel on paper",
     size: "Dimensions on request",
@@ -34,6 +39,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "polar-bear-guardian",
+    order: 30,
     title: "Into the Ice Cave",
     medium: "Oil on canvas",
     size: "Dimensions on request",
@@ -44,6 +50,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "elephant-of-memory",
+    order: 40,
     title: "The Elephant's Procession",
     medium: "Ballpoint pen on paper",
     size: "Dimensions on request",
@@ -54,6 +61,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "still-life-lantern-and-clock",
+    order: 50,
     title: "Time and Lantern",
     medium: "Soft pastel on paper",
     size: "Dimensions on request",
@@ -64,6 +72,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "tiger-spirit",
+    order: 60,
     title: "Tiger Within",
     medium: "Colored pencil on paper",
     size: "Dimensions on request",
@@ -74,6 +83,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "the-blue-devotee",
+    order: 70,
     title: "The Offering",
     medium: "Acrylic on canvas",
     size: "Dimensions on request",
@@ -84,6 +94,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "harvest-basket",
+    order: 80,
     title: "Autumn Harvest",
     medium: "Soft pastel on paper",
     size: "Dimensions on request",
@@ -94,6 +105,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "running-in-the-rain",
+    order: 90,
     title: "Running in the Rain",
     medium: "Charcoal on paper",
     year: 2016,
@@ -105,6 +117,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "clockwork-elder",
+    order: 100,
     title: "The Clockwork Elder",
     medium: "Ink on paper",
     year: 2016,
@@ -116,6 +129,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "the-tower-hat",
+    order: 110,
     title: "The Watchmaker's Hat",
     medium: "Colored pencil on paper",
     year: 2017,
@@ -127,6 +141,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "checkered-drops",
+    order: 120,
     title: "Suspended",
     medium: "Graphite on paper",
     year: 2017,
@@ -138,6 +153,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "still-life-coffee-and-scarves",
+    order: 130,
     title: "Morning Ritual",
     medium: "Soft pastel on paper",
     size: "Dimensions on request",
@@ -148,6 +164,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "heart-and-roses",
+    order: 140,
     title: "Heart in Bloom",
     medium: "Ink stipple on paper",
     size: "Dimensions on request",
@@ -158,6 +175,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "antlered-guardian",
+    order: 150,
     title: "The Antlered One",
     medium: "Ink and charcoal on paper",
     year: 2017,
@@ -169,6 +187,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "the-house-on-the-bear",
+    order: 160,
     title: "The House on the Bear",
     medium: "Ink on paper",
     size: "Dimensions on request",
@@ -179,6 +198,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "forest-spirit",
+    order: 170,
     title: "Spirit of the Forest",
     medium: "Ink on paper",
     year: 2017,
@@ -190,6 +210,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "buddha-in-color",
+    order: 180,
     title: "Buddha in Colour",
     medium: "Acrylic on canvas",
     size: "Dimensions on request",
@@ -200,6 +221,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "the-redhead",
+    order: 190,
     title: "The Redhead",
     medium: "Acrylic and pastel on paper",
     size: "Dimensions on request",
@@ -210,6 +232,7 @@ export const paintings: Painting[] = [
   },
   {
     id: "the-iron-horse",
+    order: 200,
     title: "The Iron Horse",
     medium: "Charcoal and oil on canvas",
     size: "Dimensions on request",
@@ -219,3 +242,5 @@ export const paintings: Painting[] = [
     blurb: "A steam engine breathes out a cloud that isn't just smoke — there's a face in it, watching the tracks ahead. Some engines carry more than passengers.",
   },
 ];
+
+export const orderedPaintings = [...paintings].sort((a, b) => a.order - b.order);

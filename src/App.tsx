@@ -2,7 +2,7 @@ import { useState } from "react";
 import Scene from "./components/Scene";
 import Overlay from "./components/Overlay";
 import InquiryModal from "./components/InquiryModal";
-import { paintings, type Painting } from "./data/paintings";
+import { orderedPaintings, type Painting } from "./data/paintings";
 
 function App() {
   const [focusIndex, setFocusIndex] = useState(-1);
@@ -10,11 +10,11 @@ function App() {
 
   return (
     <div className="app">
-      <Scene paintings={paintings} onFocusChange={setFocusIndex} />
+      <Scene paintings={orderedPaintings} onFocusChange={setFocusIndex} />
       <Overlay
         index={focusIndex}
-        total={paintings.length}
-        paintings={paintings}
+        total={orderedPaintings.length}
+        paintings={orderedPaintings}
         onInquire={setInquiryPainting}
       />
       <InquiryModal painting={inquiryPainting} onClose={() => setInquiryPainting(null)} />

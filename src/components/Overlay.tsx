@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { Painting } from "../data/paintings";
 import {
   ARTIST_BIO,
@@ -36,6 +37,7 @@ export default function Overlay({
 }) {
   const painting = index >= 0 && index < total ? paintings[index] : null;
   const isOutro = index === total;
+  const [collapsed, setCollapsed] = useState(false);
 
   return (
     <div className="overlay">
@@ -58,22 +60,36 @@ export default function Overlay({
       )}
 
       {painting && (
-        <div className="info-card" key={painting.id}>
-          <p className="info-count">
-            {index + 1} / {total}
-          </p>
-          <h2>{painting.title}</h2>
-          <p className="meta">
-            {painting.medium}
-            {painting.year ? ` · ${painting.year}` : ""} · {painting.size}
-          </p>
-          <p className="blurb">{painting.blurb}</p>
-          <div className="info-footer">
-            <span className="price">{painting.price}</span>
-            <button type="button" onClick={() => onInquire(painting)}>
-              Inquire to buy
+        <div className={`info-card${collapsed ? " collapsed" : ""}`} key={painting.id}>
+          <div className="info-head">
+            <p className="info-count">
+              {index + 1} / {total}
+            </p>
+            <button
+              type="button"
+              className="collapse-toggle"
+              onClick={() => setCollapsed((c) => !c)}
+              aria-label={collapsed ? "Show painting details" : "Hide painting details"}
+            >
+              {collapsed ? "Details ⌃" : "Minimise ⌄"}
             </button>
           </div>
+          <h2>{painting.title}</h2>
+          {!collapsed && (
+            <>
+              <p className="meta">
+                {painting.medium}
+                {painting.year ? ` · ${painting.year}` : ""} · {painting.size}
+              </p>
+              <p className="blurb">{painting.blurb}</p>
+              <div className="info-footer">
+                <span className="price">{painting.price}</span>
+                <button type="button" onClick={() => onInquire(painting)}>
+                  Inquire to buy
+                </button>
+              </div>
+            </>
+          )}
         </div>
       )}
 

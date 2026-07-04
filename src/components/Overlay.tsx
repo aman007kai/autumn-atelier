@@ -2,12 +2,16 @@ import { useState } from "react";
 import type { Painting } from "../data/paintings";
 import {
   ARTIST_BIO,
+  ARTIST_FULL_NAME,
   ARTIST_NAME,
+  ARTIST_PHOTO,
   CONTACT_EMAIL,
   CONTACT_PHONE,
   GALLERY_NAME,
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
+  OUTRO_EYEBROW,
+  OUTRO_HEADING,
   QUOTE,
   TAGLINE,
 } from "../config";
@@ -16,7 +20,7 @@ function ContactLinks() {
   return (
     <div className="contact-row">
       <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-      <a href={`tel:${CONTACT_PHONE.replace(/\s+/g, "")}`}>{CONTACT_PHONE}</a>
+      <a href={`tel:${CONTACT_PHONE.replace(/[\s-]+/g, "")}`}>{CONTACT_PHONE}</a>
       <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
         {INSTAGRAM_HANDLE}
       </a>
@@ -102,9 +106,14 @@ export default function Overlay({
 
       {isOutro && (
         <div className="outro-card">
-          <p className="outro-label">About the artist</p>
-          <h2>{ARTIST_NAME}</h2>
-          <p className="outro-bio">{ARTIST_BIO}</p>
+          <img className="outro-photo" src={ARTIST_PHOTO} alt={ARTIST_FULL_NAME} />
+          <p className="outro-label">{OUTRO_EYEBROW}</p>
+          <h2>{OUTRO_HEADING}</h2>
+          <div className="outro-bio">
+            {ARTIST_BIO.map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
+          </div>
           <div className="outro-commission">
             <p>Want a piece made just for you?</p>
             <button type="button" className="commission-btn" onClick={onCommission}>

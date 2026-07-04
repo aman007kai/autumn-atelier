@@ -289,15 +289,25 @@ body,
 
 .outro-card {
   margin: auto;
-  max-width: 460px;
+  max-width: 540px;
   width: 100%;
   text-align: center;
   background: rgba(10, 10, 13, 0.55);
   backdrop-filter: blur(10px);
   border: 0.5px solid rgba(244, 241, 234, 0.14);
   border-radius: 4px;
-  padding: 30px 32px;
+  padding: 22px 30px;
   animation: rise 0.5s ease;
+}
+
+.outro-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  display: block;
+  border: 0.5px solid rgba(244, 241, 234, 0.2);
 }
 
 .outro-label {
@@ -305,30 +315,39 @@ body,
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--gold);
-  margin: 0 0 8px;
+  margin: 0 0 4px;
 }
 
 .outro-card h2 {
-  font-size: clamp(22px, 3vw, 28px);
+  font-size: clamp(20px, 3vw, 26px);
   font-weight: 400;
-  margin: 0 0 14px;
+  margin: 0 0 10px;
 }
 
 .outro-card .outro-bio {
-  font-size: 14px;
-  line-height: 1.7;
+  text-align: left;
+  margin: 0 0 14px;
+}
+
+.outro-card .outro-bio p {
+  font-size: 13px;
+  line-height: 1.55;
   color: var(--ink-dim);
-  margin: 0 0 22px;
+  margin: 0 0 8px;
+}
+
+.outro-card .outro-bio p:last-child {
+  margin-bottom: 0;
 }
 
 .outro-commission {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   border-top: 0.5px solid rgba(244, 241, 234, 0.14);
-  padding-top: 20px;
-  margin-bottom: 20px;
+  padding-top: 12px;
+  margin-bottom: 12px;
 }
 
 .outro-commission p {

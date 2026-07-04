@@ -1,5 +1,27 @@
 import type { Painting } from "../data/paintings";
-import { ARTIST_NAME, GALLERY_NAME, QUOTE, TAGLINE } from "../config";
+import {
+  ARTIST_BIO,
+  ARTIST_NAME,
+  CONTACT_EMAIL,
+  CONTACT_PHONE,
+  GALLERY_NAME,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
+  QUOTE,
+  TAGLINE,
+} from "../config";
+
+function ContactLinks() {
+  return (
+    <div className="contact-row">
+      <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      <a href={`tel:${CONTACT_PHONE.replace(/\s+/g, "")}`}>{CONTACT_PHONE}</a>
+      <a href={INSTAGRAM_URL} target="_blank" rel="noreferrer">
+        {INSTAGRAM_HANDLE}
+      </a>
+    </div>
+  );
+}
 
 export default function Overlay({
   index,
@@ -12,16 +34,20 @@ export default function Overlay({
   paintings: Painting[];
   onInquire: (painting: Painting) => void;
 }) {
-  const painting = index >= 0 ? paintings[index] : null;
+  const painting = index >= 0 && index < total ? paintings[index] : null;
+  const isOutro = index === total;
 
   return (
     <div className="overlay">
       <header className="overlay-header">
-        <span className="brand">{GALLERY_NAME}</span>
-        <span className="artist">by {ARTIST_NAME}</span>
+        <div className="brand-block">
+          <span className="brand">{GALLERY_NAME}</span>
+          <span className="artist">by {ARTIST_NAME}</span>
+        </div>
+        <ContactLinks />
       </header>
 
-      {!painting && (
+      {!painting && !isOutro && (
         <div className="hero-card">
           <p className="quote">&ldquo;{QUOTE.text}&rdquo;</p>
           <p className="quote-attr">— {QUOTE.attribution}</p>
@@ -48,6 +74,15 @@ export default function Overlay({
               Inquire to buy
             </button>
           </div>
+        </div>
+      )}
+
+      {isOutro && (
+        <div className="outro-card">
+          <p className="outro-label">About the artist</p>
+          <h2>{ARTIST_NAME}</h2>
+          <p className="outro-bio">{ARTIST_BIO}</p>
+          <ContactLinks />
         </div>
       )}
     </div>

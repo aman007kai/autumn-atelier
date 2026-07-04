@@ -23,7 +23,7 @@ function GalleryContent({
     <>
       <CameraRig keyframes={keyframes} />
       <ScrollWatcher count={paintings.length} onChange={onFocusChange} />
-      <Floor length={paintings.length * SPACING} />
+      <Floor length={paintings.length * SPACING + 14} />
       <FollowLight />
       {paintings.map((painting, i) => (
         <PaintingFrame
@@ -51,7 +51,7 @@ export default function Scene({
       <ambientLight intensity={0.3} />
       <directionalLight position={[3, 6, 4]} intensity={0.25} />
       <Suspense fallback={null}>
-        <ScrollControls pages={paintings.length + 1} damping={0.3}>
+        <ScrollControls pages={paintings.length + 2} damping={0.3}>
           <GalleryContent paintings={paintings} onFocusChange={onFocusChange} />
         </ScrollControls>
       </Suspense>

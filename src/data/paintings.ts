@@ -20,7 +20,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/scarlet-portrait.jpg",
     aspect: 0.67,
-    blurb: "A gestural portrait built from ink spatter and brushwork in black, white and red.",
+    blurb: "She turns back mid-stride, red shawl catching the last of the light before the frame goes dark. The spatter and drip feel like rain caught in a single second — one you weren't meant to see.",
   },
   {
     id: "woman-with-the-blue-flame",
@@ -30,7 +30,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/woman-with-the-blue-flame.jpg",
     aspect: 0.73,
-    blurb: "A woman in black cradles a glowing blue light in her open palm.",
+    blurb: "In her open palm, a small blue fire refuses to go out. She doesn't flinch from it — she's the one who lit it, and she isn't done with it yet.",
   },
   {
     id: "polar-bear-guardian",
@@ -40,7 +40,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/polar-bear-guardian.jpg",
     aspect: 0.97,
-    blurb: "A polar bear looms over a lone traveller inside a glacial cavern.",
+    blurb: "Deep inside a wall of ice, something the size of a mountain has been waiting for someone to walk this far in. The traveller below keeps going anyway.",
   },
   {
     id: "elephant-of-memory",
@@ -50,7 +50,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/elephant-of-memory.jpg",
     aspect: 1.0,
-    blurb: "A surreal elephant carries tiny riders and birds across a fractured cliff, rendered entirely in ballpoint pen.",
+    blurb: "An elephant carries an entire kingdom on its back — riders, birds, a whole procession balanced on a crumbling cliff edge. Every line was drawn in ballpoint pen, and nothing here was ever erased.",
   },
   {
     id: "still-life-lantern-and-clock",
@@ -60,7 +60,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/still-life-lantern-and-clock.jpg",
     aspect: 0.75,
-    blurb: "An antique clock, oil lantern and woven textile arranged in warm, glowing light.",
+    blurb: "An old clock keeps time no one asked it to, wrapped in the last glow of a lantern no one's lit in years. Everything in this room has outlived the hand that arranged it.",
   },
   {
     id: "tiger-spirit",
@@ -70,7 +70,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/tiger-spirit.jpg",
     aspect: 0.72,
-    blurb: "A double-exposure study merging a woman's face with a tiger's.",
+    blurb: "Half her face is still human. The other half has already gone feral — and it's not entirely clear which one is winning.",
   },
   {
     id: "the-blue-devotee",
@@ -80,7 +80,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/the-blue-devotee.jpg",
     aspect: 0.73,
-    blurb: "A devotional figure holds a bird aloft beneath a crescent moon, in blue and gold.",
+    blurb: "Beneath a crescent moon, an offering is made without a word — just a bird held steady in an open hand. Blue like this is usually reserved for something sacred.",
   },
   {
     id: "harvest-basket",
@@ -90,7 +90,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/harvest-basket.jpg",
     aspect: 0.76,
-    blurb: "A classical still life of grapes, stone fruit and vine leaves spilling from a woven basket.",
+    blurb: "Grapes spill past the edge of the basket like they couldn't wait for the table. This is the kind of abundance that only lasts as long as the afternoon light does.",
   },
   {
     id: "running-in-the-rain",
@@ -101,7 +101,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/running-in-the-rain.jpg",
     aspect: 0.68,
-    blurb: "A lone figure sprints along a rain-drenched brick wall, lit from a single source.",
+    blurb: "Someone is running, and the wall just keeps getting longer. Every drop of rain in this piece was drawn by hand, one small mark at a time.",
   },
   {
     id: "clockwork-elder",
@@ -112,7 +112,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/clockwork-elder.jpg",
     aspect: 0.70,
-    blurb: "A bearded face fuses with brass gears and mechanism, a bird perched at its crown.",
+    blurb: "An old face fuses with gears and brass, a bird perched calmly at its crown — as if thinking, for him, has always been a mechanical act. Ink this dense rewards a second, slower look.",
   },
   {
     id: "the-tower-hat",
@@ -123,7 +123,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/the-tower-hat.jpg",
     aspect: 0.69,
-    blurb: "A pipe-smoking figure wears a hat built from tiers of a miniature clockwork town.",
+    blurb: "He carries an entire miniature town on his head, complete with its own weather rolling in. Somewhere up there, someone is running late for a train.",
   },
   {
     id: "checkered-drops",
@@ -134,7 +134,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/checkered-drops.jpg",
     aspect: 0.78,
-    blurb: "Checkered spheres stretch and fall from an unseen hand, an optical-illusion study in graphite.",
+    blurb: "Two checkered spheres stretch impossibly from a glass, suspended mid-fall forever. Drawn entirely in graphite, it's a trick the eye never quite resolves, even up close.",
   },
   {
     id: "still-life-coffee-and-scarves",
@@ -144,7 +144,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/still-life-coffee-and-scarves.jpg",
     aspect: 0.69,
-    blurb: "A coffee tin, apothecary jars and draped scarves glow against a jewel-toned background.",
+    blurb: "Jars and scarves gather like they're mid-conversation, lit in colours no kitchen actually has. It's a still life that refuses to sit still.",
   },
   {
     id: "heart-and-roses",
@@ -154,7 +154,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/heart-and-roses.jpg",
     aspect: 0.67,
-    blurb: "An anatomical heart entwines with roses inside an ornate carved frame, built entirely from stippled ink.",
+    blurb: "A heart wrapped in roses, framed like a relic that hasn't decided if it's a warning or a gift. Every line is stippled by hand — thousands of small decisions adding up to one image.",
   },
   {
     id: "antlered-guardian",
@@ -165,7 +165,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/antlered-guardian.jpg",
     aspect: 0.70,
-    blurb: "A masked, antlered figure stands amid crows in flight, half-dissolved into a dripping forest.",
+    blurb: "Crows circle a masked figure whose lower half is already dissolving into forest. She reads less like a portrait and more like a place you shouldn't wander into after dark.",
   },
   {
     id: "the-house-on-the-bear",
@@ -175,7 +175,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/the-house-on-the-bear.jpg",
     aspect: 0.67,
-    blurb: "A gothic house balances atop the back of a sleeping bear, swallows circling above.",
+    blurb: "A gothic house has made its home on the back of a sleeping bear, swallows circling overhead like they know better than to wake it. One day, it'll have to move.",
   },
   {
     id: "forest-spirit",
@@ -186,7 +186,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/forest-spirit.jpg",
     aspect: 0.70,
-    blurb: "A forest guardian sits enthroned among owls, deer, mushrooms and blooms in dense linework.",
+    blurb: "Owls, deer and mushrooms crowd around a figure who seems to have grown out of the forest floor rather than walked into it. There's a small story in every inch of ink, and you're meant to take your time finding it.",
   },
   {
     id: "buddha-in-color",
@@ -196,7 +196,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/buddha-in-color.jpg",
     aspect: 0.73,
-    blurb: "A serene face rendered in saturated blue, orange and yellow, pop-art in spirit.",
+    blurb: "A familiar face rendered in colours that shouldn't work together and somehow do. Even at rest, this one looks like it's about to say something.",
   },
   {
     id: "the-redhead",
@@ -206,7 +206,7 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/the-redhead.jpg",
     aspect: 0.71,
-    blurb: "A woman with wild copper hair and glasses gazes out against a bright teal ground.",
+    blurb: "She looks at you sideways, like she was interrupted mid-thought and hasn't decided whether to explain. The hair alone took longer than most paintings do.",
   },
   {
     id: "the-iron-horse",
@@ -216,6 +216,6 @@ export const paintings: Painting[] = [
     price: "Inquire for price",
     image: "/paintings/the-iron-horse.jpg",
     aspect: 0.67,
-    blurb: "A steam locomotive exhales a plume of smoke that resolves into a brooding face.",
+    blurb: "A steam engine breathes out a cloud that isn't just smoke — there's a face in it, watching the tracks ahead. Some engines carry more than passengers.",
   },
 ];

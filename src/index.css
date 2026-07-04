@@ -48,6 +48,14 @@ body,
 
 .overlay-header {
   display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  pointer-events: auto;
+}
+
+.brand-block {
+  display: flex;
   align-items: baseline;
   gap: 12px;
 }
@@ -63,6 +71,26 @@ body,
   font-size: 13px;
   color: var(--ink-faint);
   font-style: italic;
+}
+
+.contact-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  text-align: right;
+}
+
+.contact-row a {
+  font-size: 12px;
+  color: var(--ink-faint);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: color 0.15s ease;
+}
+
+.contact-row a:hover {
+  color: var(--gold);
 }
 
 .hero-card {
@@ -196,6 +224,54 @@ body,
   transform: scale(0.97);
 }
 
+.outro-card {
+  pointer-events: auto;
+  margin: auto;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  background: rgba(10, 10, 13, 0.55);
+  backdrop-filter: blur(10px);
+  border: 0.5px solid rgba(244, 241, 234, 0.14);
+  border-radius: 4px;
+  padding: 30px 32px;
+  animation: rise 0.5s ease;
+}
+
+.outro-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 8px;
+}
+
+.outro-card h2 {
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 400;
+  margin: 0 0 14px;
+}
+
+.outro-card .outro-bio {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink-dim);
+  margin: 0 0 22px;
+}
+
+.outro-card .contact-row {
+  align-items: center;
+  text-align: center;
+  border-top: 0.5px solid rgba(244, 241, 234, 0.14);
+  padding-top: 18px;
+  gap: 6px;
+}
+
+.outro-card .contact-row a {
+  font-size: 13px;
+  color: var(--ink-dim);
+}
+
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -265,10 +341,20 @@ body,
 
 @media (max-width: 640px) {
   .overlay-header {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .brand-block {
     flex-direction: column;
     gap: 2px;
   }
+  .contact-row {
+    font-size: 11px;
+  }
   .info-card {
     padding: 16px 18px;
+  }
+  .outro-card {
+    padding: 22px 20px;
   }
 }

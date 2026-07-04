@@ -72,6 +72,36 @@ body,
   font-style: italic;
 }
 
+.header-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.commission-btn {
+  pointer-events: auto;
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: var(--bg);
+  background: var(--gold);
+  border: none;
+  border-radius: 3px;
+  padding: 8px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.commission-btn:hover {
+  opacity: 0.85;
+}
+
+.commission-btn:active {
+  transform: scale(0.97);
+}
+
 .contact-row {
   display: flex;
   flex-direction: column;
@@ -291,11 +321,25 @@ body,
   margin: 0 0 22px;
 }
 
+.outro-commission {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-top: 0.5px solid rgba(244, 241, 234, 0.14);
+  padding-top: 20px;
+  margin-bottom: 20px;
+}
+
+.outro-commission p {
+  font-size: 14px;
+  color: var(--ink-dim);
+  margin: 0;
+}
+
 .outro-card .contact-row {
   align-items: center;
   text-align: center;
-  border-top: 0.5px solid rgba(244, 241, 234, 0.14);
-  padding-top: 18px;
   gap: 6px;
 }
 
@@ -371,6 +415,63 @@ body,
   text-align: center;
 }
 
+.commission-modal {
+  max-width: 480px;
+}
+
+.field-row {
+  display: flex;
+  gap: 12px;
+}
+
+.field-row .field-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.field-group label {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--ink-faint);
+}
+
+.field-group input,
+.field-group select,
+.field-group textarea {
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid rgba(244, 241, 234, 0.18);
+  border-radius: 3px;
+  padding: 9px 10px;
+}
+
+.field-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.commission-modal .mail-button {
+  border: none;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
 @media (max-width: 640px) {
   .overlay-header {
     flex-direction: row;
@@ -388,5 +489,9 @@ body,
   }
   .outro-card {
     padding: 22px 20px;
+  }
+  .field-row {
+    flex-direction: column;
+    gap: 0;
   }
 }

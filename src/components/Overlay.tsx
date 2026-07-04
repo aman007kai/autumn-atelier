@@ -29,11 +29,13 @@ export default function Overlay({
   total,
   paintings,
   onInquire,
+  onCommission,
 }: {
   index: number;
   total: number;
   paintings: Painting[];
   onInquire: (painting: Painting) => void;
+  onCommission: () => void;
 }) {
   const painting = index >= 0 && index < total ? paintings[index] : null;
   const isOutro = index === total;
@@ -46,7 +48,12 @@ export default function Overlay({
           <span className="brand">{GALLERY_NAME}</span>
           <span className="artist">by {ARTIST_NAME}</span>
         </div>
-        <ContactLinks />
+        <div className="header-actions">
+          <button type="button" className="commission-btn" onClick={onCommission}>
+            Commission a piece
+          </button>
+          <ContactLinks />
+        </div>
       </header>
 
       {!painting && !isOutro && (
@@ -98,6 +105,12 @@ export default function Overlay({
           <p className="outro-label">About the artist</p>
           <h2>{ARTIST_NAME}</h2>
           <p className="outro-bio">{ARTIST_BIO}</p>
+          <div className="outro-commission">
+            <p>Want a piece made just for you?</p>
+            <button type="button" className="commission-btn" onClick={onCommission}>
+              Commission a piece
+            </button>
+          </div>
           <ContactLinks />
         </div>
       )}
